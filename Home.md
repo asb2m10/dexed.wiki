@@ -1,4 +1,6 @@
-# dexed wiki
+# Dexed wiki
 
 Dexed is a multi platform, multi format plugin synth that is closely modeled on the Yamaha DX7. Dexed is also a midi cartridge librarian/manager for the DX7. Do not expect this to be a perfect clone of a DX7 since this will take years in the open source world and multiple collaborators before getting there.
 
+# Documentation
+Since Dexed is modeled on the DX7, the [Yamaha DX7 Operating Manual](http://www.synthfool.com/docs/Yamaha/DX_Series/Yamaha%20DX7%20Operating%20Manual.pdf) can be used as a reference documentation.
