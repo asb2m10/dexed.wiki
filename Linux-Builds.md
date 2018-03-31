@@ -12,12 +12,10 @@ $ sudo apt-get install freeglut3-dev g++ libasound2-dev libcurl4-openssl-dev    
 The [VST SDK](http://www.steinberg.net/en/company/developers.html) must also be downloaded.
 
 ## Buidling
-Thanks to @SpotlightKid for this easy recipe. Change my VST SDK path with yours, and run make :
+Please note that the VST SDK is no longer required to build dexed.
 
 ```bash
-srcdir=/path/to/where/i/extracted/vst3sdk
 cd Builds/Linux
-sed -i -e "s|-I ~/src/vstsdk2.4|-I $srcdir/VST3\\\\ SDK|" Makefile
 make CONFIG=Release
 install -Dm755 build/Dexed.so /usr/lib/vst/Dexed.so   
 ```
