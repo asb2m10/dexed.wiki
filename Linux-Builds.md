@@ -19,3 +19,10 @@ cd Builds/Linux
 make CONFIG=Release
 install -Dm755 build/Dexed.so /usr/lib/vst/Dexed.so   
 ```
+
+### Issues
+With version 0.9.4; ALSA seems to be re-initialized twice when the [VST plugin is loading](https://github.com/asb2m10/dexed/issues/132). ALSA is only used for the standalone version. If you need to build it to be used with a plugin, just disable ALSA :
+
+```
+make "CXXFLAGS=-D JUCE_ALSA=0"
+```
