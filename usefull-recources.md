@@ -19,9 +19,11 @@ http://yates.ca/dx7/The%20Complete%20DX7/The%20Complete%20DX7.pdf
 
 Link 4
 Basic FM Synthesis on the Yamaha DX7 - Dr. Mark Phillips 1987
+
 http://www.deepsonic.ch/deep/docs_manuals/yamaha_dx7_basic_fm_synthesis.pdf
 
 Link5
+
 The History and Practice of Electronic Music - Professor Mark W Phillips.
 http://www.studio250.fr/docs/divers%20trucs/histopratelec.pdf
 
