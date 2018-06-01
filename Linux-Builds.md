@@ -11,9 +11,6 @@ $ sudo apt-get install freeglut3-dev g++ libasound2-dev libcurl4-openssl-dev    
 
 The [VST SDK](http://www.steinberg.net/en/company/developers.html) must also be downloaded.
 
-## Buidling
-Please note that the VST SDK is no longer required to build dexed.
-
 ```bash
 cd Builds/Linux
 make CONFIG=Release
