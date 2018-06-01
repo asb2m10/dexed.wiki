@@ -9,7 +9,7 @@ $ sudo apt-get install freeglut3-dev g++ libasound2-dev libcurl4-openssl-dev    
                      libxcursor-dev libxinerama-dev libxrandr-dev mesa-common-dev
 ```
 
-The [VST SDK](http://www.steinberg.net/en/company/developers.html) must also be downloaded.
+---
 
 ```bash
 cd Builds/Linux
