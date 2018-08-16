@@ -8,13 +8,8 @@ Link 2
 
 [The power of FM](http://rofilm-media.net/rofilm_cz_17_019.htm)
 
-Link 3 takes you to a direct download of"the complete Dx7" ( PDF), BY Howard Massey( if anyone has the example 
- adui files in mp3 or similar that would be a welcome addition ).
-
-Link 3
-
-
-http://yates.ca/dx7/The%20Complete%20DX7/The%20Complete%20DX7.pdf
+Link 3 
+The link referred to  above ( Link 3) has been removed as it is now found to be broken.
 
 
 Link 4
