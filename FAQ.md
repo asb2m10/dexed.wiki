@@ -9,8 +9,10 @@ No, Apple makes it difficult for us to release new software with this old OS ver
 > Does Dexed uses the same midi velocity range (0-100) as the original DX7 ?
 
 No, the envelopes are based on the DX7II that are using the standard midi velocity range (0-127).
-Some notes seems stucked and/or generate sound indefinitly, is this a bug ?
-The envelopes on the orignal DX7 can be programmed to played indefinitly. If you want to avoid any stuck notes, but sure to set L4 = 0 and R4 = 99.
+
+> Some notes seems stucked and/or generate sound indefinitly, is this a bug ?
+
+The envelopes on the orignal DX7 can be programmed to played indefinitly. If you want to avoid any stuck notes, be sure to set L4 = 0 and R4 = 99.
 
 > How can I find help/contact the author ?
 
