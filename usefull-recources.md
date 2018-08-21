@@ -8,6 +8,10 @@ A series of YouTube video's based around the DX 7,
 
 An evolving series of FM tutorials which, according to the person behind them, will, over time, extend to a total of 8 videos exploring FM in general using several synthesizer with FM capabilities. Dexed is used for the first three videos.
 
-[Basic FM Synthesis on the Yamaha DX7 - Dr. Mark Phillips, 1987](http://www.deepsonic.ch/deep/docs_manuals/yamaha_dx7_basic_fm_synthesis.pdf) (PDF)
+[Basic FM Synthesis on the Yamaha DX7 - Dr. Mark Phillips (1987)](http://www.deepsonic.ch/deep/docs_manuals/yamaha_dx7_basic_fm_synthesis.pdf) (PDF)
 
 [The History and Practice of Electronic Music - Professor Mark W Phillips](http://www.studio250.fr/docs/divers%20trucs/histopratelec.pdf) (PDF)
+
+[The Complete DX7 - Howard Massey (Amsco Publications, 1986)](https://books.google.de/books/about/The_Complete_DX7.html) (Google books entry)
+
+A detailed, totally comprehensive practical tutorial on every aspect of operating the DX7. Long since out of print, you may be able to get it on ebay, search the web for a PDF, or try a local library: ISBN references are UK 0.7119.0996.2 or US 0.8256.1071.0. 
