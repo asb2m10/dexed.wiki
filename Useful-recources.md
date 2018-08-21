@@ -14,4 +14,4 @@ An evolving series of FM tutorials which, according to the person behind them, w
 
 [The Complete DX7 - Howard Massey (Amsco Publications, 1986)](https://books.google.de/books/about/The_Complete_DX7.html) (Google books entry)
 
-A detailed, totally comprehensive practical tutorial on every aspect of operating the DX7. Long since out of print, you may be able to get it on ebay, search the web for a PDF, or try a local library: ISBN references are UK 0.7119.0996.2 or US 0.8256.1071.0. 
+A detailed, totally comprehensive practical tutorial on every aspect of operating the DX7. Still available in online book stores, but you may be also able to get it on ebay, by searching the web for a PDF, or trying a local library: ISBN references are UK 0.7119.0996.2 or US 0.8256.1071.0. 
