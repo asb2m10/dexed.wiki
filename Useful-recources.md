@@ -2,7 +2,7 @@ Here are a few useful links dealing with FM:
 
 [Power DX7](https://www.youtube.com/channel/UCqbIk_aESNGiB8gpeJkOYVw)
 
-A series of YouTube video's based around the DX 7,
+A series of YouTube tutorial videos based around the DX 7.
 
 [The power of FM](http://rofilm-media.net/web2018_102.htm)
 
