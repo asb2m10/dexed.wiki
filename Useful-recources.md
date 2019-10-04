@@ -12,6 +12,5 @@ An evolving series of FM tutorials which, according to the person behind them, w
 
 [The History and Practice of Electronic Music - Professor Mark W Phillips](http://www.studio250.fr/docs/divers%20trucs/histopratelec.pdf) (PDF)
 
-[The Complete DX7 - Howard Massey (Amsco Publications, 1986)](https://books.google.de/books/about/The_Complete_DX7.html) (Google books entry)
-
-A detailed, totally comprehensive practical tutorial on every aspect of operating the DX7. Still available in online book stores, but you may be also able to get it on ebay, by searching the web for a PDF, or trying a local library: ISBN references are UK 0.7119.0996.2 or US 0.8256.1071.0. 
+[The Complete DX7 - Howard Massey (Amsco Publications, 1986)]https://archive.org/details/thecompletedx7
+A detailed, totally comprehensive practical tutorial on every aspect of operating the DX7. Still available in online book stores, but you may be also able to get it on ebay, by searching the web for a PDF, or trying a local library: ISBN references are UK 0.7119.0996.2 or US 0.8256.1071.0. ( note, this link takes you to a copy of the above PDF manual at the internet archive as the google link previously provided is no longer valid)
