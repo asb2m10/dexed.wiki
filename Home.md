@@ -7,5 +7,10 @@ Dexed is a multi platform, multi format plugin synth that is closely modeled on 
 * [[Dexed as a DX7 editor|Dexed as a DX7 editor]]
 
 # Documentation
-Since Dexed is modeled on the DX7, the [Yamaha DX7 Operating Manual](http://www.synthfool.com/docs/Yamaha/DX_Series/Yamaha%20DX7%20Operating%20Manual.pdf) can be used as a reference documentation.
+Since Dexed is modeled on the DX7, the Yamaha DX7 Operating Manual can be used as a reference documentation.
 
+http://www.synthfool.com/docs/Yamaha/DX_Series/Yamaha%20DX7%20Operating%20Manual.pdf
+
+Learn FM synthesis basics on MusicTech
+
+https://www.musictech.net/tutorials/fm-synthesis-basics-dexed/
