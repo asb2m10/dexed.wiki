@@ -9,17 +9,4 @@ $ sudo apt-get install freeglut3-dev g++ libasound2-dev libcurl4-openssl-dev    
                      libxcursor-dev libxinerama-dev libxrandr-dev mesa-common-dev
 ```
 
----
-
-```bash
-cd Builds/Linux
-make CONFIG=Release
-install -Dm755 build/Dexed.so /usr/lib/vst/Dexed.so   
-```
-
-### Issues
-With version 0.9.4; ALSA seems to be re-initialized twice when the [VST plugin is loading](https://github.com/asb2m10/dexed/issues/132). ALSA is only used for the standalone version. If you need to build it to be used with a plugin, just disable ALSA :
-
-```
-make "CXXFLAGS=-D JUCE_ALSA=0"
-```
+Then follow the build instructions on the project README.md file. On Linux, unless you provide a VST2 SDK path, the build will only generate a standalone build, no VST2 plugins.
