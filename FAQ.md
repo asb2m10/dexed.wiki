@@ -4,7 +4,7 @@ It is strongly suggested to delete or move the plugin before running the install
 
 > Does Dexed works on OS X 10.6 ?
 
-No, Apple makes it difficult for us to release new software with this old OS version. You can use an older version of Dexed that supports this Mac OS version : [dexed-0.9.0-osx.zip](http://le-son666.com/software/dexed/dexed-0.9.0-osx.zip)
+No, Apple makes it difficult for us to release new software with this old OS version. You can use an older version of Dexed that supports this Mac OS version : [dexed-0.9.0-osx.zip](http://www.le-son666.com/software/dexed/dexed-0.9.0-osx.zip)
 
 > Does Dexed uses the same midi velocity range (0-100) as the original DX7 ?
 
