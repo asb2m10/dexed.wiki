@@ -9,5 +9,4 @@ sudo apt install libxinerama-dev
 sudo apt install libjack-jackd2-dev
 sudo apt install libxcursor-dev
 sudo apt install libxrandr-dev
-
 ```
