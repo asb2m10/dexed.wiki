@@ -1,3 +1,9 @@
+> Dexed doesn't read DX7II or later cartridge. The data is always corrupted.
+
+For now Dexed only works with the original Mark I cartridge, supporting the extended version means also supporting the storage which can be more tedious than expected.
+
+If you need to work with those extended cartridges, you can use http://dxconvert.martintarenskeen.nl/ that can convert most of the DX familly cartridge to the DX7 Mark I.
+
 > The installer didn't update the dexed version, how can I confirm that it is installed
 
 It is strongly suggested to delete or move the plugin before running the installer. You can click on the dexed logo on the lower left, it will show the about box.
