@@ -22,7 +22,7 @@ The envelopes on the orignal DX7 can be programmed to played indefinitly. If you
 
 > How can I find help/contact the author ?
 
-If you have a generic question, you can use the [kvraudio dedicated thread for dexed](http://www.kvraudio.com/forum/viewtopic.php?f=1&t=413885). If you have found a bug, use the github page to open a new [issue](https://github.com/asb2m10/dexed/issues). I'm asb2m10 on kvraudio.
+[Surge Synth team](https://surge-synthesizer.github.io/) graciously gave dexed a channel on their [Discord Server](https://discord.com/invite/spGANHw). Feel free to join in under the "Surge Synth Team Friends" section.
 
 > Programmer/dsp enthusiast: I was expecting floating based 0.0->1.0 DSP stuff but when I read dexed code, the only thing I see are bit shifts and adds. What is going on ?
 
